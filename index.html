@@ -348,18 +348,20 @@
     .code-card p { margin: 0; font-size: 14.5px; color: #C2BFB9; }
 
     /* Footer */
-    footer { background: var(--bg); border-top: 4px solid var(--red); padding: 56px 0; }
+    footer { background: var(--bg); border-top: 4px solid var(--red); padding: 56px 0; text-align: center; }
     .footer-top {
       display: flex;
+      flex-direction: column;
       flex-wrap: wrap;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
+      text-align: center;
       gap: 22px;
       padding-bottom: 26px;
       border-bottom: 1px solid var(--border);
     }
-    .footer-sub { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #9E9B95; margin-top: 6px; }
-    .sibling-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .footer-sub { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase; color: #9E9B95; margin: 6px auto 0; text-align: center; }
+    .sibling-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
     .chip {
       padding: 9px 15px;
       border: 1px solid rgba(255,255,255,0.16);
@@ -368,15 +370,19 @@
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: #D8D6D0;
+      text-align: center;
       transition: border-color 0.2s, color 0.2s;
     }
     .chip:hover { border-color: var(--red-bright); color: #fff; }
     .footer-bottom {
       padding-top: 22px;
       display: flex;
+      flex-direction: column;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
       font-family: var(--mono);
       font-size: 11.5px;
       letter-spacing: 0.16em;
